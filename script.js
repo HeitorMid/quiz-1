@@ -1,6 +1,6 @@
 const questions = [
     {
-        question: "qual é o nome do protagonista?",
+        question: "qual é o nome do protagonista de dragon ball?",
         answers: [
             { id: 1, text: "gohan", correct:false},
             { id: 2, text: "goku", correct: true},
@@ -20,7 +20,7 @@ const questions = [
         ],
     },
     {
-        question: "Quem é o principal vilão na saga de Frieza? ",
+        question: "Quem é o principal vilão na saga de Freeza? ",
         answers: [
             { id: 1, text: "cell", correct:false},
             { id: 2, text: "majin buu", correct: false},
